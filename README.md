@@ -5,7 +5,7 @@
 
 ### 👋 About Me
 
-I’m learning how language models work and how to design the software around them. I built [KnowFlow](https://github.com/ZEKEziqi/KnowFlow) to turn study notes into interactive lessons. I also made [a Werewolf game](https://github.com/ZEKEziqi/werewolf-hybrid) where you can try to bluff an AI player.
+Hi there! I’m learning to build AI apps. Hope you’re having a great day!
 
 ---
 
