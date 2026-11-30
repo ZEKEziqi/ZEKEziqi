@@ -5,7 +5,7 @@
 
 ### 👋 About Me
 
-Hi there! I’m learning to build AI apps. Hope you’re having a great day!
+Hi there! I’m an AI student who enjoys turning ideas into things that actually work. Right now, I’m learning to build AI apps. Hope you’re having a great day!
 
 **Email** [ziqi8053@gmail.com](mailto:ziqi8053@gmail.com) · **QQ** 3521537571
 
