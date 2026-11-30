@@ -7,6 +7,8 @@
 
 Hi there! I’m learning to build AI apps. Hope you’re having a great day!
 
+**Email** [ziqi8053@gmail.com](mailto:ziqi8053@gmail.com) · **QQ** 3521537571
+
 ---
 
 ### 🧰 Tech Stack
