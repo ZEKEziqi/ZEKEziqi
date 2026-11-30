@@ -15,12 +15,12 @@ Hi there! I'm an AI student who enjoys turning ideas into things that actually w
 
 <p>
   <img src="./assets/python.svg" alt="Python" />
-  <img src="./assets/yolo.svg" alt="YOLO" />
   <img src="./assets/typescript.svg" alt="TypeScript" />
   <img src="./assets/csharp.svg" alt="C sharp" />
   <img src="./assets/fastapi.svg" alt="FastAPI" />
   <img src="./assets/react.svg" alt="React" />
   <img src="./assets/nextdotjs.svg" alt="Next.js" />
+  <img src="./assets/yolo.svg" alt="YOLO" />
   <img src="./assets/dotnet.svg" alt=".NET" />
   <img src="./assets/wpf.svg" alt="WPF" />
 </p>
