@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="35" viewBox="0 0 80 35" role="img" aria-label="WPF">
+  <rect x=".5" y=".5" width="79" height="34" rx="8" fill="#edf4fc" stroke="#cfdded"/>
+  <g transform="translate(11 8.5) scale(.75)" color="#416b9f" fill="#416b9f"><g stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"><path d="m2 8 10-5 10 5-10 5z"/><path d="m2 12 10 5 10-5M2 16l10 5 10-5"/></g></g>
+  <text x="36" y="23" fill="#292d3d" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600">WPF</text>
+</svg>
