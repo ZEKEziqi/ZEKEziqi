@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="35" viewBox="0 0 124 35" role="img" aria-label="Antigravity">
+  <rect x=".5" y=".5" width="123" height="34" rx="8" fill="#f3f1fc" stroke="#d8d4ed"/>
+  <g transform="translate(11 8.5) scale(.75)" color="#6058ae" fill="#6058ae"><g fill-rule="evenodd"><path d="M21.751 22.607c1.34 1.005 3.35.335 1.508-1.508C17.73 15.74 18.904 1 12.037 1 5.17 1 6.342 15.74.815 21.1c-2.01 2.009.167 2.511 1.507 1.506 5.192-3.517 4.857-9.714 9.715-9.714 4.857 0 4.522 6.197 9.714 9.715z"/></g></g>
+  <text x="36" y="23" fill="#292d3d" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600">Antigravity</text>
+</svg>

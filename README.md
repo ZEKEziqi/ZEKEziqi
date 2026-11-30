@@ -23,3 +23,16 @@ Hi there! I’m learning to build AI apps. Hope you’re having a great day!
   <img src="./assets/dotnet.svg" alt=".NET" />
   <img src="./assets/wpf.svg" alt="WPF" />
 </p>
+
+---
+
+### 🛠️ Tools I Use
+
+<p>
+  <img src="./assets/codex.svg" alt="Codex" />
+  <img src="./assets/antigravity.svg" alt="Antigravity" />
+  <img src="./assets/deepseekharness.svg" alt="Deepseekharness" />
+  <img src="./assets/docker.svg" alt="Docker" />
+  <img src="./assets/git.svg" alt="Git" />
+  <img src="./assets/vite.svg" alt="Vite" />
+</p>

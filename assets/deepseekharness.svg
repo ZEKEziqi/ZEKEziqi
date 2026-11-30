@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="167" height="35" viewBox="0 0 167 35" role="img" aria-label="Deepseekharness">
+  <rect x=".5" y=".5" width="166" height="34" rx="8" fill="#eef2ff" stroke="#cfd8ed"/>
+  <g transform="translate(11 8.5) scale(.75)" color="#4165af" fill="#4165af"><g stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2.5" y="4" width="19" height="16" rx="4"/><path d="m7 9 3 3-3 3m6 0h4"/></g></g>
+  <text x="36" y="23" fill="#292d3d" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600">Deepseekharness</text>
+</svg>
