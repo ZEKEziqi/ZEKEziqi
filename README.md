@@ -31,7 +31,7 @@ Hi there! I’m learning to build AI apps. Hope you’re having a great day!
 <p>
   <img src="./assets/codex.svg" alt="Codex" />
   <img src="./assets/antigravity.svg" alt="Antigravity" />
-  <img src="./assets/deepseekharness.svg" alt="Deepseekharness" />
+  <img src="./assets/deepseek-harness.svg" alt="DeepSeek Harness" />
   <img src="./assets/docker.svg" alt="Docker" />
   <img src="./assets/git.svg" alt="Git" />
   <img src="./assets/vite.svg" alt="Vite" />
