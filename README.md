@@ -1,4 +1,7 @@
-<img src="./assets/hello.svg" width="100%" alt="Hi, I’m Zeke. Exploring AI architecture." />
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/hello-mobile.svg" />
+  <img src="./assets/hello.svg" width="100%" alt="Hi, I’m Zeke. Exploring AI architecture." />
+</picture>
 
 ### 👋 About Me
 
