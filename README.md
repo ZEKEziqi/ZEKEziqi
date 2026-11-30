@@ -15,6 +15,7 @@ Hi there! I’m learning to build AI apps. Hope you’re having a great day!
 
 <p>
   <img src="./assets/python.svg" alt="Python" />
+  <img src="./assets/yolo.svg" alt="YOLO" />
   <img src="./assets/typescript.svg" alt="TypeScript" />
   <img src="./assets/csharp.svg" alt="C sharp" />
   <img src="./assets/fastapi.svg" alt="FastAPI" />
